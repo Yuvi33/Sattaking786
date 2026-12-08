@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-07T23:31:53.647Z",
-  "time": "5:01:53 AM",
+  "timestamp": "2026-12-08T07:25:33.850Z",
+  "time": "12:55:33 PM",
   "games": [
     {
       "name": "DESAWAR",
       "timing": "05:00 AM",
-      "result": "20",
-      "oldResult": "--",
-      "newResult": "20",
-      "timestamp": "2026-12-07T23:31:53.671Z"
+      "result": "64",
+      "oldResult": "20",
+      "newResult": "64",
+      "timestamp": "2026-12-08T07:25:33.877Z"
     },
     {
       "name": "FARIDABAD",
@@ -16,7 +16,7 @@
       "result": "XX",
       "oldResult": "98",
       "newResult": "XX",
-      "timestamp": "2026-12-07T23:31:53.675Z"
+      "timestamp": "2026-12-08T07:25:33.876Z"
     },
     {
       "name": "GHAZIABAD",
@@ -24,7 +24,7 @@
       "result": "XX",
       "oldResult": "98",
       "newResult": "XX",
-      "timestamp": "2026-12-07T23:31:53.676Z"
+      "timestamp": "2026-12-08T07:25:33.879Z"
     },
     {
       "name": "GALI",
@@ -32,7 +32,7 @@
       "result": "XX",
       "oldResult": "20",
       "newResult": "XX",
-      "timestamp": "2026-12-07T23:31:53.677Z"
+      "timestamp": "2026-12-08T07:25:33.879Z"
     }
   ]
 }
